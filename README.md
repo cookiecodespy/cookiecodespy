@@ -11,7 +11,8 @@ I built is in pilot with a real barbershop, and the rest of what I ship lives be
 **[spanish-news-nlp-pipeline](https://github.com/cookiecodespy/spanish-news-nlp-pipeline)** —
 reproducible Spanish-language NLP pipeline: RSS collection → cleaning/dedup →
 weak-supervised dataset → baseline classifiers → macro P/R/F1 metrics, all
-re-runnable from a committed snapshot.
+re-runnable from a committed snapshot (TF-IDF baseline F1-macro 0.432 vs 0.054
+majority floor on 6 news sections).
 
 ## Now
 
