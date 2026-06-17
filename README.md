@@ -2,7 +2,7 @@
 
 **AI & automation builder — Santiago, Chile.** I build AI systems that run in production, not demos: agents that execute real tasks, data pipelines, and conversational tools with actual users on the other side.
 
-🌐 **Portfolio → [cookiecodespy.github.io](https://cookiecodespy.github.io)** · 📫 tomisotz@outlook.cl · [LinkedIn](https://www.linkedin.com/in/tomas-sotz-a38a11340/)
+🌐 **Portfolio → [cookiecodespy.github.io](https://cookiecodespy.github.io)** · 📫 tomas.sotz@blue-box.cl · [LinkedIn](https://www.linkedin.com/in/tomas-sotz-a38a11340/)
 
 ## Start here
 
