@@ -1,26 +1,26 @@
 # Tomás Sotz
 
-**AI & automation builder — Santiago, Chile.** I build AI systems that run in production, not demos: agents that execute real tasks, data pipelines, and conversational tools with actual users on the other side.
+**Computer Engineering · AI systems · automation · software engineering**
 
-🌐 **Portfolio → [cookiecodespy.github.io](https://cookiecodespy.github.io)** · 📫 tomas.sotz@blue-box.cl · [LinkedIn](https://www.linkedin.com/in/tomas-sotz-a38a11340/)
+I build practical software systems around applied AI, automation, developer tooling, and operational workflows. My public GitHub is a curated set of projects and case studies; production systems, client work, and company IP stay private.
 
-## Start here
+🌐 [Portfolio](https://cookiecodespy.github.io) · 📫 tomas.sotz@blue-box.cl · [LinkedIn](https://www.linkedin.com/in/tomas-sotz-a38a11340/)
 
-- 🧪 **[spanish-news-nlp-pipeline](https://github.com/cookiecodespy/spanish-news-nlp-pipeline)** — reproducible Spanish-language NLP pipeline: RSS collection → cleaning/dedup → weak-supervised dataset → baselines → macro P/R/F1, all re-runnable from a committed snapshot. **F1-macro 0.432 vs 0.054 majority floor** on 6 news sections.
-- 🤖 **OpenClaw Personal Ops** — my whole machine, driven from WhatsApp: it runs commands, manages files and deployments, with persistent memory and custom skills I wrote. *(Private — walkthrough on request.)*
-- 💈 **barbershop-ai** — a WhatsApp receptionist that parses service, staff and time from a single phrase and books appointments; **in a real production pilot.** *(Private — walkthrough on request.)*
-- 🌐 **[bluebox-web](https://github.com/cookiecodespy/bluebox-web)** — corporate site I designed and shipped end-to-end (Next.js + TypeScript). [Live ↗](https://cookiecodespy.github.io/bluebox-web/)
+## Selected work
 
-## My stack
+- **[spanish-news-nlp-pipeline](https://github.com/cookiecodespy/spanish-news-nlp-pipeline)** — reproducible Spanish-language NLP pipeline covering RSS collection, cleaning/deduplication, weak-supervised dataset generation, baselines, and macro P/R/F1 evaluation.
+- **Agent orchestration & automation** — private systems and experiments for multi-agent workflows, task execution, supervision, and operational tooling. Public write-ups and sanitized components are being prepared separately.
+- **Applied AI products** — production-oriented conversational and workflow automation projects, kept private when they contain business logic, customer context, infrastructure details, or company IP.
 
-- **Local LLMs:** Ollama — Gemma 4 12B · Qwen 3 14B · DeepSeek-R1 14B · Llama 3.2 Vision
-- **Infra / homelab:** Dell PowerEdge R715 · RTX 4060 Ti · Docker · Linux — I prototype and test offline before anything touches a paid API
-- **Build:** Python · scikit-learn · pandas · TypeScript · Next.js · Node.js · SQL · Supabase/Postgres
-- **AI tooling:** Claude Code · OpenClaw · Codex
+## Engineering focus
 
-## Now
+Python · TypeScript · Linux · Docker · SQL · Next.js · Node.js · Postgres/Supabase · applied AI · automation · agent systems
 
-Building and testing AI agent workflows, data processing & pipeline automation for real operations, and keeping production pilots alive. Computer Engineering @ Universidad San Sebastián. Open to **AI internships & collaborations**.
+## Current focus
+
+Building reliable agent workflows, research/data pipelines, and automation systems that can be inspected, reproduced, and used in real operations.
+
+Computer Engineering @ Universidad San Sebastián, Santiago, Chile.
 
 ## Credentials
 
