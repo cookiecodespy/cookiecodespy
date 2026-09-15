@@ -8,7 +8,7 @@ I work across **software engineering, applied AI, automation, product developmen
 
 At **BlueBox**, I contribute across engineering, product, technical direction and company operations while helping expand a long-running software business into AI-enabled products, automation and modern technical workflows.
 
-Outside company work, I build and research **agent systems, orchestration infrastructure, local AI environments, research pipelines and experimental software**. I care less about demos and more about systems that can be inspected, reproduced, operated and improved.
+Outside company work, I build and research **agent systems, orchestration infrastructure, local AI environments, research pipelines and experimental software**. I care about systems that can be inspected, reproduced, operated and improved.
 
 I lived and studied in the United States during part of my childhood and work comfortably in both English and Spanish. My long-term direction is deeper specialization in **artificial intelligence and cybersecurity**.
 
