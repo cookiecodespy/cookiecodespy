@@ -1,83 +1,67 @@
 # Tomás Sotz
 
-**Building AI systems, software products and technical operations.**
+**I run the technical side of a software company — and build the AI systems it runs on.**
 
-Civil Computer Engineering @ Universidad San Sebastián · English / Spanish · Santiago, Chile
-
-I work across **software engineering, applied AI, automation, product development and technical operations**.
-
-At **BlueBox**, I contribute across engineering, product, technical direction and company operations while helping expand a long-running software business into AI-enabled products, automation and modern technical workflows.
-
-Outside company work, I build and research **agent systems, orchestration infrastructure, local AI environments, research pipelines and experimental software**. I care about systems that can be inspected, reproduced, operated and improved.
-
-I lived and studied in the United States during part of my childhood and work comfortably in both English and Spanish. My long-term direction is deeper specialization in **artificial intelligence and cybersecurity**.
+Technical direction at **BlueBox** · Ingeniería Civil Informática @ Universidad San Sebastián · Santiago, Chile 🇨🇱
+Bilingual EN/ES — part of my childhood in the United States · Going deeper into **AI and security**
 
 [Portfolio](https://cookiecodespy.github.io) · [LinkedIn](https://www.linkedin.com/in/tomas-sotz-a38a11340/) · [Email](mailto:tomas.sotz@blue-box.cl)
 
-## Selected public work
+---
 
-### [spanish-news-nlp-pipeline](https://github.com/cookiecodespy/spanish-news-nlp-pipeline)
+## How I work
 
-A reproducible Spanish-language NLP project that is evolving into a public **research and knowledge pipeline for AI-agent engineering**.
+Most of what I build runs unattended — agent systems that execute real work, local assistants, pipelines a business depends on. In that world the interesting engineering isn't the model. It's what happens when the system is wrong and nobody is watching.
 
-The project combines dataset discipline with a security-conscious research architecture: official-source allowlists, provenance, bounded discovery, offline tests, and explicit separation between external content and agent instructions.
+So I keep receipts, and I write down what I could *not* prove:
 
-**Current public direction:** trusted-source discovery → normalized research artifacts → knowledge cards → human-reviewed doctrine candidates → agent consumption.
+- My project state documents label every claim **`[VERIFIED]` / `[ASSERTED]` / `[UNKNOWN]`**. An agent reporting "done" is not evidence of anything.
+- My orchestration kernel ships a **19 KB `LIMITATIONS.md`** — what it does *not* do, sitting next to what it does.
+- When my own diagnosis of a compositor crash turned out to be wrong, the postmortem says so in writing: *"the previous diagnosis was false."*
+- I found that the "100 % offline" guarantee in one of my own projects had **never once worked** — an import error swallowed by `2>/dev/null || true`. The timestamps are in the writeup: a real `git fetch` at 16:21:45, and the self-test at 16:21:51 reporting *"external connections: 0."*
 
-### [LifeOS](https://github.com/cookiecodespy/habit-app)
+That last one became the rule I care about most: **failing closed isn't enough — it has to fail loudly.** A guard that aborts silently is a guard you don't have.
 
-An offline-first personal planning and habit system built as a PWA, with timeline planning, routines, recurring tasks, local persistence and natural-language task management in Spanish.
+---
 
-The project includes its own offline build pipeline, CSP-conscious packaging and browser verification instead of relying on runtime transpilation.
+## Selected work
 
-## Selected private work
+### Public
 
-### Agent systems & orchestration
+**[spanish-news-nlp-pipeline](https://github.com/cookiecodespy/spanish-news-nlp-pipeline)** · Python
+Fully reproducible Spanish-language NLP pipeline: RSS collection → weak supervision → leakage-safe splits → baselines → honest macro metrics. Runs end to end on a laptop in under a minute. CI, tests, MIT.
+Now evolving in public into a research pipeline for agent engineering, on a default-deny source allowlist where **external content is data, never instructions**.
 
-Ongoing engineering around multi-agent execution, manager/worker architectures, supervision, recovery, guardrails, persistent runtimes and local agent infrastructure.
+**[LifeOS](https://github.com/cookiecodespy/habit-app)** · JavaScript / PWA
+Offline-first daily planner and habit tracker with natural-language task capture in Spanish. No backend. The JSX is **precompiled offline** into a self-contained bundle, so the app ships under a CSP with no `unsafe-eval`, and boots are verified headless instead of by hand.
 
-This work includes experiments and systems built with local and hosted models, agent harnesses and custom control layers. Public components and engineering case studies are separated from private infrastructure.
+### Built, not yet public
 
-### BlueBox systems
+**AgentOS** — a multi-agent orchestration kernel. You describe a project in one terminal; a chief plans it, managers and workers execute it, and you never carry messages between models by hand. v1 passed acceptance on the **sixth clean attempt**, with **14/14 adversarial tests** — including killing a worker mid-task, deterministically — then was frozen at a tag with its budget ledger reconciled.
 
-Company work across business software, logistics/WMS systems, internal tooling, automation and AI-enabled workflows.
+**DONNA** — a personal assistant that runs entirely on local models (Hermes + Gemma 4 12B on Ollama), no external APIs, with path containment the agent cannot argue its way out of. Recovered and re-verified through five independent audit rounds, where the implementer does not get to grant himself the pass.
 
-Production source code, operational details and company IP remain private. Public-facing case studies will focus on architecture, engineering decisions and outcomes rather than proprietary implementation.
+> Engineering case studies for both are in progress: architecture, failure analysis and postmortems — not proprietary code.
 
-### Applied AI products
+---
 
-Production-oriented conversational and workflow automation systems, including assistants that translate natural-language requests into real operational actions.
+## Stack
 
-The focus is integrating AI into usable software and business processes rather than showcasing isolated model demos.
+`Python` `TypeScript` `JavaScript` `Bash` · `Next.js` `Node` `React` · `PostgreSQL` `SQLite`
+`Linux (Arch/Hyprland)` `Docker` `GitHub Actions` · local LLMs via `Ollama` · multi-agent harnesses and custom control layers
 
-## Engineering focus
-
-- **Agent systems** — orchestration, supervision, tool use, recovery and safety
-- **Applied AI** — turning model capabilities into useful products and workflows
-- **Automation** — operational, developer and business workflows
-- **Software products** — Python, TypeScript, Next.js, Node.js, SQL and Postgres
-- **Infrastructure** — Linux, Docker, GitHub Actions, local AI and self-hosted environments
-- **Security & reliability** — provenance, isolation, guardrails, failure handling and increasingly cybersecurity
-
-## Current direction
-
-I am exploring how reliable agent systems can move from individual experiments into **repeatable engineering infrastructure**.
-
-A large part of that work is continuous technical research: following new model capabilities, agent architectures, orchestration approaches and security practices, then testing the useful ideas in real systems instead of treating research as an end in itself.
+---
 
 ## Background
 
-- **Ingeniería Civil Informática** — Universidad San Sebastián, Santiago
-- **Bilingual:** English / Spanish
-- **Industry:** software, automation, logistics systems, applied AI and technical operations through BlueBox
-- **Long-term focus:** artificial intelligence + cybersecurity
+**Ingeniería Civil Informática** — Universidad San Sebastián, Santiago
+Technical direction, product and operations at **BlueBox**, a software company working in business systems, logistics/WMS, automation and applied AI.
+Long-term focus: **artificial intelligence and cybersecurity.**
 
-## Credentials
-
-[<img src="images/it-essentials.png" alt="Cisco IT Essentials verified badge" width="90">](https://www.credly.com/badges/a2f54417-2ce5-4580-9d05-7e8fa212b17f/public_url)
+[<img src="images/it-essentials.png" alt="Cisco IT Essentials verified badge" width="80">](https://www.credly.com/badges/a2f54417-2ce5-4580-9d05-7e8fa212b17f/public_url)
 
 **Cisco IT Essentials** — Cisco Networking Academy · [verified on Credly](https://www.credly.com/badges/a2f54417-2ce5-4580-9d05-7e8fa212b17f/public_url)
 
 ---
 
-Interested in serious technical conversations and collaborations around **agent systems, applied AI, software infrastructure, automation and cybersecurity**.
+Open to serious technical conversations about agent systems, applied AI, infrastructure and security. Reach me in **English or Spanish**.
