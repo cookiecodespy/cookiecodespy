@@ -1,0 +1,5 @@
+numpy>=2
+pillow>=11
+scipy>=1.14
+fonttools>=4.55
+brotli>=1.1
