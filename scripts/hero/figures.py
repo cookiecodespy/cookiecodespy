@@ -1,8 +1,7 @@
 """Target silhouettes for the particle morph, rendered to boolean masks.
 
 * Omarchy: the official square icon plus the official wordmark, both copied
-  unmodified from the installed Omarchy package (MIT, basecamp/omarchy) into
-  scripts/hero/source/.
+  unmodified from Omarchy. Source and MIT notice: scripts/hero/source/.
 * Code: a geometric "</>" drawn from strokes, so no font is needed in CI.
 """
 from __future__ import annotations

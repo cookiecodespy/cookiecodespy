@@ -35,6 +35,10 @@ DATA = ROOT / "data/profile.json"
 MAX_BYTES = 900_000
 MARKUP = {"HTML", "CSS", "SCSS"}
 DATA_DRIVEN = ("conway-", "stats-")
+SVG_NS = "http://www.w3.org/2000/svg"
+MOTION = frozenset(f"{{{SVG_NS}}}{name}" for name in ("animate", "animateTransform", "animateMotion"))
+STILL_GRAPHICS = ("hero", "typing", "card-agentos", "card-donna", "card-nlp", "card-lifeos",
+                  "stage", "conway", "footer")
 PAL = PALETTES["ferrari"]
 UA = {"User-Agent": "profile-readme-builder", "Accept": "application/vnd.github+json"}
 
@@ -411,6 +415,18 @@ def footer(c):
 
 
 # --------------------------------------------------------------------------
+def still_svg(svg: str) -> str:
+    """Keep the authored base frame and omit animated-only decorations."""
+    ET.register_namespace("", SVG_NS)
+    root = ET.fromstring(svg)
+    for parent in root.iter():
+        for child in list(parent):
+            if (child.tag in MOTION or child.get("opacity") == "0"
+                    or child.find(f"{{{SVG_NS}}}animateMotion") is not None):
+                parent.remove(child)
+    return ET.tostring(root, encoding="unicode") + "\n"
+
+
 def render(data: dict) -> dict[str, str]:
     files = {}
     for theme in ("dark", "light"):
@@ -424,6 +440,12 @@ def render(data: dict) -> dict[str, str]:
         files[f"stats-{theme}.svg"] = stats(data, c)
         files[f"stack-{theme}.svg"] = stack_card(c)
         files[f"footer-{theme}.svg"] = footer(c)
+        for graphic in STILL_GRAPHICS:
+            name = f"{graphic}-{theme}.svg"
+            animated = files.get(name)
+            if animated is None:
+                animated = (OUT / name).read_text(encoding="utf-8")
+            files[f"{graphic}-still-{theme}.svg"] = still_svg(animated)
     return files
 
 
