@@ -343,11 +343,11 @@ def conway(data, c):
 
 
 STACK = [
-    ("languages", "Python · TypeScript · JavaScript · Java · SQL · Bash"),
+    ("languages", "Python · TypeScript · JavaScript · SQL · Bash"),
     ("apps", "Next.js · React · Node.js · Prisma · REST APIs"),
-    ("data / ml", "PostgreSQL · SQLite · Supabase · scikit-learn · pandas"),
+    ("data / ml", "PostgreSQL · SQLite · scikit-learn · pandas"),
     ("systems", "Linux (Omarchy / Arch / Hyprland) · Docker · GitHub Actions"),
-    ("ai", "LLM APIs · Claude Code · Codex · multi-agent systems · Ollama (local LLMs)"),
+    ("ai", "Claude Code · Codex · LLM APIs · local models via Ollama"),
 ]
 
 
